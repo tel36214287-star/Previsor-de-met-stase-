@@ -1,0 +1,5 @@
+{
+  "name": "OncoPredict AI",
+  "description": "Central de inteligência clínica para predição de metástases e suporte à decisão médica.",
+  "requestFramePermissions": []
+}
